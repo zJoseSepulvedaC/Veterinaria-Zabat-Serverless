@@ -1,0 +1,9 @@
+{
+  "name": "veterinaria-zabat-functions",
+  "version": "1.0.0",
+  "description": "Sistema Serverless para Veterinaria Zabat",
+  "main": "index.js",
+  "dependencies": {
+    "@azure/cosmos": "^4.0.0"
+  }
+}
